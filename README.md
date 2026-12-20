@@ -10,7 +10,7 @@
 <a href="https://your-site.com"><img src="https://img.shields.io/badge/Portfolio-2F57D6?style=for-the-badge" alt="Portfolio"></a>
 </div>
 
-I'm a Computer Science student and full-stack developer. I build mobile apps with Flutter and React Native, and web apps with React. On the backend, I develop REST APIs with Node.js and Prisma, and use Socket.IO and Redis for real-time features.
+I'm a Software Engineer and ML enthusiast. I build mobile apps with Flutter and React Native, and web apps with React. On the backend, I develop REST APIs with Node.js and Prisma, and use Socket.IO and Redis for real-time features.
 
 ## Featured projects
 
@@ -67,4 +67,4 @@ A React Native app for exploring meals by category. Each meal has its own detail
 
 ## Problem solving
 
-I practise data structures and algorithms in Java, with 40+ problems solved across arrays, linked lists, stacks, heaps, tries and more in [LeetCodeChallenge](https://github.com/Irshad-ullah/LeetCodeChallenge).
+I practise data structures and algorithms in Java, with 100+ problems solved across arrays, linked lists, stacks, heaps, tries and more in [LeetCodeChallenge](https://github.com/Irshad-ullah/LeetCodeChallenge).
