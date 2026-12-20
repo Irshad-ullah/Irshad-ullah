@@ -7,7 +7,7 @@
 <a href="https://www.linkedin.com/in/irshad-ullah-a405452a1/"><img src="https://img.shields.io/badge/LinkedIn-2F57D6?style=for-the-badge" alt="LinkedIn"></a>
 &nbsp;&nbsp;<a href="mailto:irshadullah062021@gmail.com"><img src="https://img.shields.io/badge/Email-2F57D6?style=for-the-badge" alt="Email"></a>
 &nbsp;&nbsp;
-<a href="https://your-site.com"><img src="https://img.shields.io/badge/Portfolio-2F57D6?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://irshad-ullah.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2F57D6?style=for-the-badge" alt="Portfolio"></a>
 </div>
 
 I'm a Software Engineer and ML enthusiast. I build mobile apps with Flutter and React Native, and web apps with React. On the backend, I develop REST APIs with Node.js and Prisma, and use Socket.IO and Redis for real-time features.
