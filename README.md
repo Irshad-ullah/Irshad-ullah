@@ -14,6 +14,12 @@ I'm a Computer Science student and full-stack developer. I build mobile apps wit
 
 ## Featured projects
 
+### 🎯 [Muqayyim](https://github.com/Irshad-ullah/Muqayyim)
+
+An AI career guidance platform, built as a final year project in a team of three. It turns a CV into a skills profile, matches it to IT roles and shows which skills are missing. Users can then follow a learning path, verify skills with quizzes and practise with AI mock interviews.
+
+`React` `Node.js` `FastAPI` `MongoDB` `Gemini`
+
 ### 🎬 [MovieApp](https://github.com/Irshad-ullah/MovieApp)
 
 A Flutter app for discovering movies, with live data from TMDB. Users can search and filter by genre, watch trailers inside the app and rate what they've seen. A Python service uses those ratings to recommend movies that match their taste, while Firebase handles login and stores the ratings.
@@ -26,11 +32,6 @@ A React Native app for exploring meals by category. Each meal has its own detail
 
 `React Native` `Expo` `Redux Toolkit` `React Navigation`
 
-### 🎯 [Muqayyim](https://github.com/Irshad-ullah/Muqayyim)
-
-An AI career guidance platform, built as a final year project in a team of three. It turns a CV into a skills profile, matches it to IT roles and shows which skills are missing. Users can then follow a learning path, verify skills with quizzes and practise with AI mock interviews.
-
-`React` `Node.js` `FastAPI` `MongoDB` `Gemini`
 
 ## Tech stack
 
